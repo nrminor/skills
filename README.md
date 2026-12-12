@@ -17,9 +17,11 @@ A small collection of reusable guidance I use with my coding agents. Each skill 
 | [`jj-preemptive-conflict-resolution`](skills/jj-preemptive-conflict-resolution/SKILL.md) | Resolving or avoiding difficult conflicts in a Jujutsu commit graph.         |
 | [`local-ci`](skills/local-ci/SKILL.md)                                                   | Developing and testing GitHub Actions workflows locally with `wrkflw`.       |
 | [`logging`](skills/logging/SKILL.md)                                                     | Adding useful structured logging based on wide events.                       |
+| [`naive-agent-test`](skills/naive-agent-test/SKILL.md)                                   | Testing whether fresh agents recover effective context from a handoff.       |
 | [`performance-design`](skills/performance-design/SKILL.md)                               | Preserving a high performance ceiling during architecture and planning.      |
 | [`pr-score`](skills/pr-score/SKILL.md)                                                   | Scoring a merge-ready PR for vocabulary, hygiene, and module debt.           |
 | [`reflect`](skills/reflect/SKILL.md)                                                     | Improving processes and future enforcement from session evidence.           |
+| [`reorient`](skills/reorient/SKILL.md)                                                   | Recovering process context and priorities after compaction.                  |
 | [`self-doubt`](skills/self-doubt/SKILL.md)                                               | Stress-testing a proposed solution before committing to it.                  |
 | [`speak-in-code`](skills/speak-in-code/SKILL.md)                                         | Exploring alternative designs through code sketches with minimal prose.     |
 | [`whole-game-sketch`](skills/whole-game-sketch/SKILL.md)                                 | Resolving a complete, checked implementation sketch into a spec.             |

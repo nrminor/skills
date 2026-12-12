@@ -20,6 +20,7 @@ A small collection of reusable guidance I use with my coding agents. Each skill 
 | [`pr-score`](skills/pr-score/SKILL.md)                                                   | Scoring a merge-ready PR for vocabulary, hygiene, and module debt.           |
 | [`self-doubt`](skills/self-doubt/SKILL.md)                                               | Stress-testing a proposed solution before committing to it.                  |
 | [`speak-in-code`](skills/speak-in-code/SKILL.md)                                         | Exploring alternative designs through code sketches with minimal prose.     |
+| [`whole-game-sketch`](skills/whole-game-sketch/SKILL.md)                                 | Resolving a complete, checked implementation sketch into a spec.             |
 
 ## Installing
 

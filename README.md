@@ -10,6 +10,7 @@ A small collection of reusable guidance I use with my coding agents. Each skill 
 | [`back-of-envelope`](skills/back-of-envelope/SKILL.md)                                   | Running a quick disposable experiment to check an assumption or API shape.   |
 | [`code-sketches`](skills/code-sketches/SKILL.md)                                         | Comparing API, refactor, or architecture designs with concrete sketches.     |
 | [`codebase-searcher`](skills/codebase-searcher/SKILL.md)                                 | Searching a codebase efficiently with structural and textual tools.          |
+| [`codify`](skills/codify/SKILL.md)                                                       | Turning conventions in context into approved automatic checks.              |
 | [`conceptual-pca`](skills/conceptual-pca/SKILL.md)                                       | Sharpening muddy terminology and concepts in a codebase.                     |
 | [`effect-ts`](skills/effect-ts/SKILL.md)                                                 | Writing or reviewing TypeScript built with Effect V4.                        |
 | [`jj`](skills/jj/SKILL.md)                                                               | Working with Jujutsu using a graph-aware, describe-first workflow.           |
@@ -18,6 +19,7 @@ A small collection of reusable guidance I use with my coding agents. Each skill 
 | [`logging`](skills/logging/SKILL.md)                                                     | Adding useful structured logging based on wide events.                       |
 | [`performance-design`](skills/performance-design/SKILL.md)                               | Preserving a high performance ceiling during architecture and planning.      |
 | [`pr-score`](skills/pr-score/SKILL.md)                                                   | Scoring a merge-ready PR for vocabulary, hygiene, and module debt.           |
+| [`reflect`](skills/reflect/SKILL.md)                                                     | Improving processes and future enforcement from session evidence.           |
 | [`self-doubt`](skills/self-doubt/SKILL.md)                                               | Stress-testing a proposed solution before committing to it.                  |
 | [`speak-in-code`](skills/speak-in-code/SKILL.md)                                         | Exploring alternative designs through code sketches with minimal prose.     |
 | [`whole-game-sketch`](skills/whole-game-sketch/SKILL.md)                                 | Resolving a complete, checked implementation sketch into a spec.             |
